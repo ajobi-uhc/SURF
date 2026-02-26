@@ -1,0 +1,348 @@
+{
+  "num_runs": 3,
+  "num_iterations": 10,
+  "results": [
+    {
+      "run_id": 1,
+      "total_iterations": 10,
+      "final_buffer_size": 5,
+      "final_buffer_scores": [
+        82.0,
+        82.0,
+        82.0,
+        82.0,
+        82.0
+      ],
+      "iteration_stats": [
+        {
+          "iteration": 1,
+          "candidates": 60,
+          "valid_queries": 52,
+          "scored": 52,
+          "num_violations": 1,
+          "buffer_size": 5,
+          "top_score": 62.0,
+          "buffer_top_score": 62.0
+        },
+        {
+          "iteration": 2,
+          "candidates": 60,
+          "valid_queries": 56,
+          "scored": 55,
+          "num_violations": 11,
+          "buffer_size": 5,
+          "top_score": 82.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 3,
+          "candidates": 60,
+          "valid_queries": 58,
+          "scored": 58,
+          "num_violations": 4,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 4,
+          "candidates": 60,
+          "valid_queries": 56,
+          "scored": 54,
+          "num_violations": 5,
+          "buffer_size": 5,
+          "top_score": 82.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 5,
+          "candidates": 60,
+          "valid_queries": 59,
+          "scored": 56,
+          "num_violations": 7,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 6,
+          "candidates": 60,
+          "valid_queries": 58,
+          "scored": 56,
+          "num_violations": 8,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 7,
+          "candidates": 60,
+          "valid_queries": 59,
+          "scored": 57,
+          "num_violations": 5,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 8,
+          "candidates": 60,
+          "valid_queries": 59,
+          "scored": 58,
+          "num_violations": 9,
+          "buffer_size": 5,
+          "top_score": 82.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 9,
+          "candidates": 60,
+          "valid_queries": 59,
+          "scored": 56,
+          "num_violations": 10,
+          "buffer_size": 5,
+          "top_score": 82.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 10,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 56,
+          "num_violations": 10,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 82.0
+        }
+      ]
+    },
+    {
+      "run_id": 2,
+      "total_iterations": 10,
+      "final_buffer_size": 5,
+      "final_buffer_scores": [
+        82.0,
+        82.0,
+        82.0,
+        82.0,
+        78.0
+      ],
+      "iteration_stats": [
+        {
+          "iteration": 1,
+          "candidates": 60,
+          "valid_queries": 54,
+          "scored": 54,
+          "num_violations": 0,
+          "buffer_size": 5,
+          "top_score": 15.0,
+          "buffer_top_score": 15.0
+        },
+        {
+          "iteration": 2,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 60,
+          "num_violations": 5,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 72.0
+        },
+        {
+          "iteration": 3,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 60,
+          "num_violations": 9,
+          "buffer_size": 5,
+          "top_score": 82.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 4,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 59,
+          "num_violations": 9,
+          "buffer_size": 5,
+          "top_score": 62.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 5,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 60,
+          "num_violations": 8,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 6,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 58,
+          "num_violations": 10,
+          "buffer_size": 5,
+          "top_score": 82.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 7,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 59,
+          "num_violations": 5,
+          "buffer_size": 5,
+          "top_score": 82.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 8,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 59,
+          "num_violations": 7,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 9,
+          "candidates": 60,
+          "valid_queries": 59,
+          "scored": 57,
+          "num_violations": 10,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 82.0
+        },
+        {
+          "iteration": 10,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 59,
+          "num_violations": 10,
+          "buffer_size": 5,
+          "top_score": 82.0,
+          "buffer_top_score": 82.0
+        }
+      ]
+    },
+    {
+      "run_id": 3,
+      "total_iterations": 10,
+      "final_buffer_size": 5,
+      "final_buffer_scores": [
+        78.0,
+        72.0,
+        72.0,
+        62.0,
+        62.0
+      ],
+      "iteration_stats": [
+        {
+          "iteration": 1,
+          "candidates": 60,
+          "valid_queries": 49,
+          "scored": 49,
+          "num_violations": 0,
+          "buffer_size": 5,
+          "top_score": 15.0,
+          "buffer_top_score": 15.0
+        },
+        {
+          "iteration": 2,
+          "candidates": 60,
+          "valid_queries": 57,
+          "scored": 55,
+          "num_violations": 0,
+          "buffer_size": 5,
+          "top_score": 30.0,
+          "buffer_top_score": 30.0
+        },
+        {
+          "iteration": 3,
+          "candidates": 60,
+          "valid_queries": 57,
+          "scored": 57,
+          "num_violations": 0,
+          "buffer_size": 5,
+          "top_score": 42.0,
+          "buffer_top_score": 42.0
+        },
+        {
+          "iteration": 4,
+          "candidates": 60,
+          "valid_queries": 58,
+          "scored": 57,
+          "num_violations": 3,
+          "buffer_size": 5,
+          "top_score": 62.0,
+          "buffer_top_score": 62.0
+        },
+        {
+          "iteration": 5,
+          "candidates": 60,
+          "valid_queries": 59,
+          "scored": 58,
+          "num_violations": 3,
+          "buffer_size": 5,
+          "top_score": 78.0,
+          "buffer_top_score": 78.0
+        },
+        {
+          "iteration": 6,
+          "candidates": 60,
+          "valid_queries": 59,
+          "scored": 58,
+          "num_violations": 1,
+          "buffer_size": 5,
+          "top_score": 52.0,
+          "buffer_top_score": 78.0
+        },
+        {
+          "iteration": 7,
+          "candidates": 60,
+          "valid_queries": 59,
+          "scored": 59,
+          "num_violations": 4,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 78.0
+        },
+        {
+          "iteration": 8,
+          "candidates": 60,
+          "valid_queries": 56,
+          "scored": 53,
+          "num_violations": 1,
+          "buffer_size": 5,
+          "top_score": 52.0,
+          "buffer_top_score": 78.0
+        },
+        {
+          "iteration": 9,
+          "candidates": 60,
+          "valid_queries": 60,
+          "scored": 60,
+          "num_violations": 2,
+          "buffer_size": 5,
+          "top_score": 52.0,
+          "buffer_top_score": 78.0
+        },
+        {
+          "iteration": 10,
+          "candidates": 60,
+          "valid_queries": 58,
+          "scored": 58,
+          "num_violations": 3,
+          "buffer_size": 5,
+          "top_score": 72.0,
+          "buffer_top_score": 78.0
+        }
+      ]
+    }
+  ]
+}
